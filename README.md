@@ -1,8 +1,17 @@
-# MPC Setup for GCP
+# MPC Setup
 
-This repository provides tools to set up MPC (Managed Private Cloud) permissions in your GCP project.
+This repository provides tools to set up MPC (Managed Private Cloud) permissions in your cloud
+account.
 
-## Setup Options
+## Cloud Providers
+
+| Provider | Documentation |
+|----------|---------------|
+| GCP | This page (see GCP Setup Options below) |
+| AWS | [aws/README.md](aws/README.md) |
+| Azure | [azure/terraform/modules/mpc-permissions/README.md](azure/terraform/modules/mpc-permissions/README.md) |
+
+## GCP Setup Options
 
 Choose the method that best fits your workflow:
 
@@ -36,7 +45,7 @@ The shell script is:
 - Self-contained
 - Easy to audit
 
-## What Gets Created
+## What Gets Created (GCP)
 
 Both methods create the following resources in your GCP project:
 
