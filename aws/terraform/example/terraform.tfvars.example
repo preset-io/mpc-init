@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars and fill in your values
+
+# The external ID provided by Preset (REQUIRED)
+sts_external_id = "external-id-provided-by-preset"
+
+# Optional: the Preset environment allowed to assume the role
+# Options: Production, Staging
+# Default: "Production"
+# preset_env = "Production"
+
+# Optional: AWS region used for the provider (IAM resources are global)
+# Default: "us-east-1"
+# region = "us-east-1"
